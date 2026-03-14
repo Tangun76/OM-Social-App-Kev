@@ -1,0 +1,20 @@
+[vite] connecting...
+[vite] connected.
+Auto-syncing post history on Calendar page load...
+Auto-sync failed, will rely on manual sync: 
+TypeError {message: "Failed to execute 'fetch' on 'Window': '/api/post-history/sync' is not a valid HTTP method."}
+Failed to execute 'fetch' on 'Window': '/api/post-history/sync' is not a valid HTTP method.
+Auto-syncing post history on Calendar page load...
+Auto-sync failed, will rely on manual sync: 
+TypeError {message: "Failed to execute 'fetch' on 'Window': '/api/post-history/sync' is not a valid HTTP method."}
+Failed to execute 'fetch' on 'Window': '/api/post-history/sync' is not a valid HTTP method.
+at window.fetch (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:218642)
+at apiRequest (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/src/lib/queryClient.ts:9:21)
+at autoSync (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/src/pages/Calendar.tsx:45:30)
+at https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/src/pages/Calendar.tsx:54:7
+at commitHookEffectListMount (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:16915:34)
+at commitPassiveMountOnFiber (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:18156:19)
+at commitPassiveMountEffects_complete (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:18129:17)
+at commitPassiveMountEffects_begin (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:18119:15)
+at commitPassiveMountEffects (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:18109:11)
+at flushPassiveEffectsImpl (https://eee5321c-b780-4275-af41-73b8ebcc29d8-00-2t8axnxvjiu40.kirk.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=45628329:19490:11)

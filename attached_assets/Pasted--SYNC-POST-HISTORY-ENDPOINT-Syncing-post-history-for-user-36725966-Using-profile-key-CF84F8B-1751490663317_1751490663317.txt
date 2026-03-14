@@ -1,0 +1,120 @@
+== SYNC POST HISTORY ENDPOINT ===
+Syncing post history for user: 36725966
+Using profile key: CF84F8BC-2BEC4011-BB3C4CE1-10F09F53
+API Key available: true
+Fetching history from endpoint: history?startDate=2025-04-02T21:09:51.729Z&endDate=2025-07-02T21:09:51.729Z&limit=100
+Full Ayrshare history response: {
+  "history": [
+    {
+      "created": "2025-06-30T23:37:27Z",
+      "errors": [],
+      "id": "EBoiBT4zlQqju0S95tIs",
+      "mediaUrls": [
+        "https://media.ayrshare.com/bb3106095747aafe815804597d1f5e7e1553ec7b/Y2Cwkc_fmivhg-QrLWmoY.mp4"
+      ],
+      "platforms": [
+        "twitter"
+      ],
+      "post": "tes tytgfdsfged",
+      "postIds": [
+        {
+          "status": "success",
+          "id": "1939830705640415308",
+          "postUrl": "https://twitter.com/kevin_badii/status/1939830705640415308",
+          "platform": "twitter"
+        }
+      ],
+      "profileTitle": "Kevin Bahrabadi",
+      "refId": "bb3106095747aafe815804597d1f5e7e1553ec7b",
+      "scheduleDate": "2025-06-30T23:37:27Z",
+      "shortenLinks": false,
+      "status": "success",
+      "type": "now"
+    },
+    {
+      "created": "2025-06-30T23:32:15Z",
+      "errors": [
+        {
+          "action": "post",
+          "status": "error",
+          "code": 136,
+          "message": "Media URLs invalid. Please verify the media is an externally accessible URL.",
+          "details": "Received HTTP status code: 403. Status Text: Forbidden",
+          "verifyCheck": true,
+          "platform": "twitter"
+        }
+      ],
+      "id": "sR2MsujiFOWsWSlfaXY1",
+      "mediaUrls": [
+        "https://media.ayrshare.com/bb3106095747aafe815804597d1f5e7e1553ec7b/9l0ydNQVM4fznpfvNsT3W.mp4"
+      ],
+      "platforms": [
+        "twitter"
+      ],
+      "post": "test video tutroail",
+      "postIds": [],
+      "profileTitle": "Kevin Bahrabadi",
+      "refId": "bb3106095747aafe815804597d1f5e7e1553ec7b",
+      "scheduleDate": "2025-06-30T23:32:15Z",
+      "shortenLinks": false,
+      "status": "error",
+      "type": "now"
+    },
+    {
+      "created": "2025-06-30T23:03:30Z",
+      "errors": [
+        {
+          "action": "post",
+          "status": "error",
+          "code": 136,
+          "message": "Media URLs invalid. Please verify the media is an externally accessible URL.",
+          "details": "Received HTTP status code: 404. Status Text: ",
+          "verifyCheck": true,
+          "platform": "twitter"
+        }
+      ],
+      "id": "XRkzOj9OQ6P0pGd7zZgm",
+      "mediaUrls": [
+        "https://cdn.example.com/media/CreatorOS(2).mp4"
+      ],
+      "platforms": [
+        "twitter"
+      ],
+      "post": "video upload tutorial test",
+      "postIds": [],
+      "profileTitle": "Kevin Bahrabadi",
+      "refId": "bb3106095747aafe815804597d1f5e7e1553ec7b",
+      "scheduleDate": "2025-06-30T23:03:30Z",
+      "shortenLinks": false,
+      "status": "error",
+      "type": "now"
+    },
+    {
+      "created": "2025-06-30T22:54:42Z",
+      "errors": [],
+      "id": "T5xn4Dtat2ssHAaPVDuz",
+      "mediaUrls": [],
+      "platforms": [
+        "twitter"
+      ],
+      "post": "test tutorial 1",
+      "postIds": [
+        {
+          "status": "success",
+          "id": "1939819919807300065",
+          "postUrl": "https://twitter.com/kevin_badii/status/1939819919807300065",
+          "platform": "twitter"
+        }
+      ],
+      "profileTitle": "Kevin Bahrabadi",
+      "refId": "bb3106095747aafe815804597d1f5e7e1553ec7b",
+      "scheduleDate": "2025-06-30T22:54:42Z",
+      "shortenLinks": false,
+      "status": "success",
+      "type": "now"
+    }
+  ],
+  "refId": "bb3106095747aafe815804597d1f5e7e1553ec7b",
+  "count": 4,
+  "lastUpdated": "2025-07-02T21:09:52.119Z",
+  "nextUpdate": "2025-07-02T21:10:52.119Z"
